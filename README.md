@@ -7,6 +7,12 @@ at `/admin` opens or closes requests and changes the request password.
 `/api/admin/now-playing` and `/api/admin/playlist` return the current playback
 and up to 50 playlist items for admin sessions.
 
+## Architecture
+
+![Architecture](https://stack-viz.kanta-y-0126.workers.dev/api/card?repo=k4nkan/dj-system-for-clark)
+
+The diagram is generated from `stack.yaml`.
+
 ## Pages
 
 <p>

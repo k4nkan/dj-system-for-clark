@@ -1,0 +1,18 @@
+title: dj-system-for-clark
+groups:
+  - {id: vercel, label: Vercel}
+nodes:
+  - {id: guest,   label: Guest,          col: 0, row: 0}
+  - {id: admin,   label: Admin,          col: 0, row: 1}
+  - {id: ui,      label: Request UI,     col: 1, row: 0, icon: html,    group: vercel}
+  - {id: adminui, label: Admin UI,       col: 1, row: 1, icon: html,    group: vercel}
+  - {id: api,     label: API Functions,  col: 2, row: 0, icon: nodejs,  group: vercel}
+  - {id: blob,    label: Private Blob,   col: 2, row: 1, icon: vercel,  group: vercel}
+  - {id: spotify, label: Spotify API,    col: 3, row: 0, icon: spotify}
+edges:
+  - {from: guest,   to: ui}
+  - {from: admin,   to: adminui}
+  - {from: ui,      to: api}
+  - {from: adminui, to: api}
+  - {from: api,     to: blob,    both: true}
+  - {from: api,     to: spotify, both: true}
